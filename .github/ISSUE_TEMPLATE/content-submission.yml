@@ -1,0 +1,43 @@
+name: 文字投稿 / 脱敏归档（不会 Git 也能发）
+description: 不熟悉 Git / PR？直接在这里贴出你的实测、踩坑复盘或作品介绍，维护者协助整理入库并署名
+title: "[投稿] "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        不会用 Git 完全没关系！把你的一手实测、工程复盘或自荐工具发在这里，我们会在与你确认脱敏细节后整理进仓库并保留你的署名。
+  - type: dropdown
+    id: category
+    attributes:
+      label: 投稿类别
+      options:
+        - evals/（探索：模型边界实测与翻车样本）
+        - field-notes/（落地：工程架构、成本账与踩坑复盘）
+        - showcase/（应用：个人/团队可运行工具与 MVP）
+    validations:
+      required: true
+  - type: input
+    id: attribution
+    attributes:
+      label: 希望展示的署名（GitHub ID 或昵称）
+      placeholder: 例如 @your-handle 或昵称
+    validations:
+      required: true
+  - type: textarea
+    id: content
+    attributes:
+      label: 正文内容
+      description: 可直接按自由文本粘贴，也可参考仓库 templates/ 目录的结构。如果是 showcase 作品，请顺手说明利益相关与坦诚局限。
+      placeholder: 写下背景、做法、真实数据/翻车样本，以及你的判断...
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: 发布前确认
+      options:
+        - label: 我确认内容已完成脱敏（无真实客户信息、密钥 Token、内网地址或未授权内部数据）
+          required: true
+        - label: 我同意文字内容按 CC BY-NC 4.0、附带代码按 Apache-2.0 收录到公开仓库（若为外部独立项目链接，外部项目仍沿用原协议）
+          required: true

@@ -1,0 +1,29 @@
+# Scaloptic 双协议说明 / Dual License
+
+本仓库采用**代码与内容分离**的双协议授权方式（除非具体目录或文件另有明确说明）：
+
+## 1. 代码与工具（Apache License 2.0）
+
+适用于本仓库内所有源代码、评测脚本、自动化工作流、站点配置与构建代码，包括但不限于：
+
+- `.vitepress/`、`.github/`、`package.json` 及站点主题/构建脚本
+- 位于 `evals/`、`field-notes/`、`showcase/` 目录下的可运行代码、测试脚本与配置文件
+
+上述内容遵循 **Apache License, Version 2.0** 授权，完整条款见 [`LICENSE-CODE`](LICENSE-CODE)。
+
+## 2. 文章、实测与文档（CC BY-NC 4.0）
+
+适用于本仓库内所有文字内容、宣言、社群文档、实测报告、踩坑复盘、作品介绍卡片与图表，包括但不限于：
+
+- `MANIFESTO.md`、`README.md`、`CONTRIBUTING.md`、`docs/`、`templates/`
+- 位于 `evals/`、`field-notes/`、`showcase/` 目录下的 Markdown 文章、分析结论、样本整理与图片素材
+
+上述内容遵循 **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** 授权，完整条款见 [`LICENSE-CONTENT`](LICENSE-CONTENT)（或访问 <https://creativecommons.org/licenses/by-nc/4.0/>）。
+
+使用与转载时请满足：
+- **署名（BY）**：注明原作者（或 `Scaloptic Contributors`）及原文仓库链接，并说明是否作了修改；
+- **非商业性使用（NC）**：未经原作者明确授权，不得用于商业培训、付费课程、付费合集、商业引流软文或商业网站转载变现。
+
+## 3. 外部项目边界声明
+
+`showcase/` 目录下的成员作品卡片（参见 `templates/showcase-card.md`）中仅以链接形式引用的**外部独立项目、工具或商业产品**，其代码与服务继续沿用各自原项目声明的开源协议或商业条款，**不受本仓库 `Apache-2.0` 或 `CC BY-NC 4.0` 协议约束**。

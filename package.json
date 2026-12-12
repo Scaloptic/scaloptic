@@ -1,0 +1,15 @@
+{
+  "name": "scaloptic",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Seeing AI clearly at scale — through real evals, field engineering, and useful craft.",
+  "scripts": {
+    "docs:dev": "vitepress dev",
+    "docs:build": "vitepress build",
+    "docs:preview": "vitepress preview"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}

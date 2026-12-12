@@ -1,0 +1,23 @@
+name: 0 号宣言讨论与修订建议
+description: 对 MANIFESTO.md 或社群基本约定的讨论、补充或修订建议
+title: "[宣言讨论] "
+labels: ["manifesto"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        《0 号宣言》不是僵化条文，而是随着实测和共识持续演进的起点。欢迎在这里提出具体修订建议或非共识思考。
+  - type: textarea
+    id: target_section
+    attributes:
+      label: 涉及宣言的哪一部分？
+      placeholder: 例如：第一部分第 2 条 / 四条小约定...
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 你的想法或建议修改方式
+      placeholder: 为什么觉得这里可以调整，或者在实践中遇到了什么新情况？
+    validations:
+      required: true

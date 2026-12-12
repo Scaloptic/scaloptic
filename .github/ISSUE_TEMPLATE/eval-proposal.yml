@@ -1,0 +1,41 @@
+name: 评测选题征集（Eval Proposal）
+description: 提议一个值得大家一起实测的模型能力边界、场景或对比评测题
+title: "[Eval 选题] "
+labels: ["eval-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        想摸清某个模型或 Agent 工具在真实场景里到底行不行？在这里丢一个具体、可验证的选题，大家一起跑样本、凑对比数据。
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 想测什么具体场景或边界？
+      description: 越具体越好（例如：特定上下文长度下的代码重构准确率、多轮工具调用失败恢复等）。
+      placeholder: 描述任务输入、预期输出和真实使用背景...
+    validations:
+      required: true
+  - type: textarea
+    id: failure_hypothesis
+    attributes:
+      label: 你目前观察到或怀疑的翻车点是什么？
+      placeholder: 是格式崩坏、幻觉、指令遗忘，还是成本/延迟不可接受？
+    validations:
+      required: true
+  - type: textarea
+    id: verdict_criteria
+    attributes:
+      label: 怎么算“跑通”或“翻车”？（判定标准）
+      description: 尽量给出可复现、客观的检查方式（Verifier / 单测 / 人工核对维度）。
+    validations:
+      required: false
+  - type: dropdown
+    id: thesis_type
+    attributes:
+      label: 初步判断：薄冰还是厚土？
+      options:
+        - 可能是当前模型短期缺陷（薄冰，下代模型可能直接解决）
+        - 结构性难题（厚土，需要评测闭环 / 工具链 / 工程约束）
+        - 还不确定，先实测再看
+    validations:
+      required: false

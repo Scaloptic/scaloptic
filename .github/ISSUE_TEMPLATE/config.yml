@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: GitHub Discussions（日常交流 / 自我介绍 / 非正式想法）
+    url: https://github.com/scaloptic/scaloptic/discussions
+    about: 想聊聊最近在折腾的事、加入社群或发起开放式讨论？请来这里发帖。
