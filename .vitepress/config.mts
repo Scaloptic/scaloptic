@@ -53,14 +53,34 @@ export default defineConfig({
   base: '/scaloptic/',
   cleanUrls: true,
   lastUpdated: true,
-  srcExclude: ['README.md', '**/node_modules/**', '.github/**'],
+  srcExclude: ['README.md', '**/node_modules/**', '.github/**', 'public/**'],
 
   head: [
-    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/scaloptic/favicon.svg' }]
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/scaloptic/favicon.svg' }],
+    ['link', { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/scaloptic/favicon-32x32.png' }],
+    ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/scaloptic/apple-touch-icon.png' }],
+    ['link', { rel: 'manifest', href: '/scaloptic/site.webmanifest' }],
+    ['meta', { name: 'theme-color', content: '#0f766e' }],
+    ['meta', { property: 'og:type', content: 'website' }],
+    ['meta', { property: 'og:site_name', content: 'Scaloptic' }],
+    ['meta', { property: 'og:title', content: 'Scaloptic — 用长期尺度的透镜看清 AI' }],
+    ['meta', { property: 'og:description', content: 'Seeing AI clearly at scale — through real evals, field engineering, and useful craft.' }],
+    ['meta', { property: 'og:url', content: 'https://scaloptic.github.io/scaloptic/' }],
+    ['meta', { property: 'og:image', content: 'https://scaloptic.github.io/scaloptic/og-image.png' }],
+    ['meta', { property: 'og:image:width', content: '1200' }],
+    ['meta', { property: 'og:image:height', content: '630' }],
+    ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
+    ['meta', { name: 'twitter:title', content: 'Scaloptic — 用长期尺度的透镜看清 AI' }],
+    ['meta', { name: 'twitter:description', content: 'Seeing AI clearly at scale — through real evals, field engineering, and useful craft.' }],
+    ['meta', { name: 'twitter:image', content: 'https://scaloptic.github.io/scaloptic/og-image.png' }]
   ],
 
   themeConfig: {
-    logo: '/favicon.svg',
+    logo: {
+      light: '/logo-light.svg',
+      dark: '/logo-dark.svg',
+      alt: 'Scaloptic'
+    },
     siteTitle: 'Scaloptic',
 
     nav: [
@@ -116,7 +136,8 @@ export default defineConfig({
           { text: '作品卡片模板 (showcase-card)', link: '/templates/showcase-card' },
           { text: '社群文档总览', link: '/docs/' },
           { text: '群公告一屏版', link: '/docs/announcement' },
-          { text: '招募与组织简介', link: '/docs/recruitment' }
+          { text: '招募与组织简介', link: '/docs/recruitment' },
+          { text: '品牌与组织资产', link: '/docs/brand' }
         ]
       }
     ],

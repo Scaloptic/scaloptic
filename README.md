@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="public/brand/readme-banner-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="public/brand/readme-banner-light.png">
+    <img alt="Scaloptic — Seeing AI clearly at scale" src="public/brand/readme-banner-dark.png" width="100%">
+  </picture>
+</p>
+
 # Scaloptic
 
 > **Seeing AI clearly at scale — through real evals, field engineering, and useful craft.**  
@@ -16,7 +24,8 @@
 | 路径 | 用途 | 对应模板 |
 | :--- | :--- | :--- |
 | [`MANIFESTO.md`](MANIFESTO.md) | 社群 0 号宣言（通过 Issue / PR 持续演进） | — |
-| [`docs/`](docs/) | 社群运营文案（[群公告一屏版](docs/announcement.md) · [招募与组织简介](docs/recruitment.md)） | — |
+| [`docs/`](docs/) | 社群运营文案与品牌套件（[群公告](docs/announcement.md) · [招募简介](docs/recruitment.md) · [品牌资产](docs/brand.md)） | — |
+| [`public/brand/`](public/brand/) | 组织头像（1024px）、字标、Social Preview 与社群分享卡片 | — |
 | `evals/` | **探索**：一手模型边界实测、翻车样本与可复现用例 | [`templates/eval-case.md`](templates/eval-case.md) |
 | `field-notes/` | **落地**：工程架构、成本账、踩坑复盘与“何时不用 AI” | [`templates/field-note.md`](templates/field-note.md) |
 | `showcase/` | **应用**：成员做的可运行小工具与 MVP（附坦诚局限） | [`templates/showcase-card.md`](templates/showcase-card.md) |

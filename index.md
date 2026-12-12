@@ -5,6 +5,10 @@ hero:
   name: Scaloptic
   text: 用长期尺度的透镜看清 AI
   tagline: Seeing AI clearly at scale — 探索真实边界 · 啃下场景落地 · 做出有用的东西
+  image:
+    light: /hero-light.svg
+    dark: /hero-dark.svg
+    alt: Scaloptic — 用长期尺度的透镜看清 AI
   actions:
     - theme: brand
       text: 先读 0 号宣言
@@ -48,4 +52,5 @@ features:
 | **参与贡献** | Git PR 投稿流 & 非 Git 用户纯文字投稿流 | [阅读 CONTRIBUTING](/CONTRIBUTING) |
 | **内容模板** | 边界实测、落地复盘、作品卡片标准结构 | [查看模板总览](/templates/) |
 | **社群文案** | 群公告一屏版与对外招募简介 | [查看运营文档](/docs/) |
+| **品牌资产** | 组织头像、字标、社交卡片与主页模板 | [查看品牌套件](/docs/brand) |
 | **讨论与投稿** | 提评测选题、交纯文字稿或参与讨论 | [Discussions](https://github.com/scaloptic/scaloptic/discussions) · [Issues](https://github.com/scaloptic/scaloptic/issues/new/choose) |

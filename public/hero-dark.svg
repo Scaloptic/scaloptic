@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" fill="none">
+  <defs>
+    <radialGradient id="hGlow_True" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#0284C7" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hRim_True" x1="100" y1="100" x2="380" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#99F6E4"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="hS_True" x1="190" y1="175" x2="290" y2="305" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#99F6E4"/>
+      <stop offset="50%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <clipPath id="hLensClip_True">
+      <circle cx="240" cy="240" r="126"/>
+    </clipPath>
+    <clipPath id="hInnerClip_True">
+      <circle cx="240" cy="240" r="27"/>
+    </clipPath>
+  </defs>
+
+  <!-- Ambient optical aura -->
+  <circle cx="240" cy="240" r="224" fill="url(#hGlow_True)"/>
+
+  <!-- Subtle architectural crosshair & logarithmic grid circles -->
+  <line x1="240" y1="24" x2="240" y2="456" stroke="rgba(148, 163, 184, 0.12)" stroke-width="1.2" stroke-dasharray="4 6"/>
+  <line x1="24" y1="240" x2="456" y2="240" stroke="rgba(148, 163, 184, 0.12)" stroke-width="1.2" stroke-dasharray="4 6"/>
+  <circle cx="240" cy="240" r="212" stroke="rgba(148, 163, 184, 0.12)" stroke-width="1.2"/>
+  <circle cx="240" cy="240" r="182" stroke="rgba(148, 163, 184, 0.22)" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <circle cx="240" cy="240" r="152" stroke="rgba(148, 163, 184, 0.12)" stroke-width="1.2"/>
+
+  <!-- Outer scale strata arcs (muted noisy world outside the lens) -->
+  <path d="M 42 292 Q 240 226 438 292" stroke="rgba(100, 116, 139, 0.22)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 52 332 Q 240 272 428 332" stroke="rgba(100, 116, 139, 0.22)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 58 188 Q 240 132 422 188" stroke="rgba(100, 116, 139, 0.22)" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Precision degree calibration ticks around r=182 -->
+  <line x1="118.38" y1="118.38" x2="104.94" y2="104.94" stroke="#5EEAD4" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="132.86" y1="100.37" x2="125.55" y2="90.85" stroke="rgba(148, 163, 184, 0.32)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="152.00" y1="87.58" x2="146.00" y2="77.19" stroke="rgba(148, 163, 184, 0.32)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="172.65" y1="77.40" x2="168.06" y2="66.31" stroke="rgba(148, 163, 184, 0.32)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="194.45" y1="70.00" x2="191.34" y2="58.41" stroke="rgba(148, 163, 184, 0.32)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="217.03" y1="65.51" x2="215.46" y2="53.61" stroke="rgba(148, 163, 184, 0.32)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="240.00" y1="68.00" x2="240.00" y2="49.00" stroke="#5EEAD4" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="262.97" y1="65.51" x2="264.54" y2="53.61" stroke="rgba(148, 163, 184, 0.32)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="285.55" y1="70.00" x2="288.66" y2="58.41" stroke="rgba(148, 163, 184, 0.32)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="307.35" y1="77.40" x2="311.94" y2="66.31" stroke="rgba(148, 163, 184, 0.32)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="328.00" y1="87.58" x2="334.00" y2="77.19" stroke="rgba(148, 163, 184, 0.32)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="347.14" y1="100.37" x2="354.45" y2="90.85" stroke="rgba(148, 163, 184, 0.32)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="361.62" y1="118.38" x2="375.06" y2="104.94" stroke="#5EEAD4" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="361.62" y1="361.62" x2="375.06" y2="375.06" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="347.14" y1="379.63" x2="354.45" y2="389.15" stroke="rgba(148, 163, 184, 0.32)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="328.00" y1="392.42" x2="334.00" y2="402.81" stroke="rgba(148, 163, 184, 0.32)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="307.35" y1="402.60" x2="311.94" y2="413.69" stroke="rgba(148, 163, 184, 0.32)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="285.55" y1="410.00" x2="288.66" y2="421.59" stroke="rgba(148, 163, 184, 0.32)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="262.97" y1="414.49" x2="264.54" y2="426.39" stroke="rgba(148, 163, 184, 0.32)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="240.00" y1="412.00" x2="240.00" y2="431.00" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="217.03" y1="414.49" x2="215.46" y2="426.39" stroke="rgba(148, 163, 184, 0.32)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="194.45" y1="410.00" x2="191.34" y2="421.59" stroke="rgba(148, 163, 184, 0.32)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="172.65" y1="402.60" x2="168.06" y2="413.69" stroke="rgba(148, 163, 184, 0.32)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="152.00" y1="392.42" x2="146.00" y2="402.81" stroke="rgba(148, 163, 184, 0.32)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="132.86" y1="379.63" x2="125.55" y2="389.15" stroke="rgba(148, 163, 184, 0.32)" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="118.38" y1="361.62" x2="104.94" y2="375.06" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- Central Objective Lens Body -->
+  <circle cx="240" cy="240" r="126" fill="#0B1324" fill-opacity="0.78"/>
+
+  <!-- Inside Lens: Refracted & clarified scale curves + optical convergence rays -->
+  <g clip-path="url(#hLensClip_True)">
+    <!-- Subtle inner measurement grid -->
+    <circle cx="240" cy="240" r="88" stroke="rgba(148, 163, 184, 0.12)" stroke-width="1.2"/>
+    <!-- Clarified thick/thin scale waves (thin ice vs deep ground) -->
+    <path d="M 104 316 Q 240 228 376 316" stroke="rgba(45, 212, 191, 0.35)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 104 282 Q 240 194 376 282" stroke="#5EEAD4" stroke-width="3.5" stroke-linecap="round" opacity="0.42"/>
+    <path d="M 104 198 Q 240 120 376 198" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" opacity="0.40"/>
+
+    <!-- Optical convergence beams from outer pillars to focal core -->
+    <line x1="90.9" y1="135.6" x2="240" y2="240" stroke="#5EEAD4" stroke-width="1.5" opacity="0.28"/>
+    <line x1="389.1" y1="135.6" x2="240" y2="240" stroke="#38BDF8" stroke-width="1.5" opacity="0.28"/>
+    <line x1="240.0" y1="422.0" x2="240" y2="240" stroke="#5EEAD4" stroke-width="1.5" opacity="0.28"/>
+
+    <!-- Specular lens glass reflection -->
+    <path d="M 142 186 A 112 112 0 0 1 278 134" stroke="#F0FDFA" stroke-width="2.2" stroke-linecap="round" opacity="0.22"/>
+  </g>
+
+  <!-- Objective Lens Outer Machined Rim -->
+  <circle cx="240" cy="240" r="126" stroke="url(#hRim_True)" stroke-width="3.5"/>
+  <circle cx="240" cy="240" r="134" stroke="rgba(148, 163, 184, 0.22)" stroke-width="1.2"/>
+
+  <!-- Central Scaloptic S Mark inside the Objective Lens -->
+  <g transform="rotate(-18 240 240)">
+    <path d="M 268.25 192.98 A 32 32 0 1 0 240 240 A 32 32 0 1 1 211.75 287.02" stroke="url(#hS_True)" stroke-width="20" stroke-linecap="round"/>
+  </g>
+  <!-- Focal ocular ring -->
+  <circle cx="240" cy="240" r="27" fill="#0B1324" fill-opacity="0.45"/>
+  <g clip-path="url(#hInnerClip_True)">
+    <g transform="translate(240 240) scale(1.14) translate(-240 -240) rotate(-18 240 240)">
+      <path d="M 268.25 192.98 A 32 32 0 1 0 240 240 A 32 32 0 1 1 211.75 287.02" stroke="url(#hS_True)" stroke-width="21" stroke-linecap="round"/>
+    </g>
+    <path d="M 218 228 A 23 23 0 0 1 247 217" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+  </g>
+  <circle cx="240" cy="240" r="27" stroke="url(#hRim_True)" stroke-width="2.4"/>
+
+  <!-- Three orbiting pillar facet nodes (Evals / Field Notes / Showcase) -->
+  <g>
+    <circle cx="90.9" cy="135.6" r="14" fill="#0F172A" stroke="#5EEAD4" stroke-width="2.5"/>
+    <circle cx="90.9" cy="135.6" r="4.5" fill="#5EEAD4"/>
+
+    <circle cx="389.1" cy="135.6" r="14" fill="#0F172A" stroke="#38BDF8" stroke-width="2.5"/>
+    <circle cx="389.1" cy="135.6" r="4.5" fill="#38BDF8"/>
+
+    <circle cx="240.0" cy="422.0" r="14" fill="#0F172A" stroke="url(#hRim_True)" stroke-width="2.5"/>
+    <circle cx="240.0" cy="422.0" r="4.5" fill="#5EEAD4"/>
+  </g>
+</svg>
